@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Books | Emmet Park Press</title>
+  <meta name="description" content="Titles from Emmet Park Press.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="index.html">Emmet Park Press</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="books.html" aria-current="page">Books</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1>Books</h1>
+
+    <article class="book">
+      <div class="cover" role="img" aria-label="Cover placeholder">Cover<br>coming soon</div>
+      <div>
+        <h2>Lorem Ipsum: A Title</h2>
+        <p><em>by <a href="https://example.com/REPLACE-WITH-DIANE-WRITES-URL" rel="noopener">Diane Writes</a></em></p>
+        <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam.</p>
+        <p><a href="https://example.com/REPLACE-WITH-RETAILER-LINK" rel="noopener">Buy this book</a></p>
+      </div>
+    </article>
+
+    <article class="book">
+      <div class="cover" role="img" aria-label="Cover placeholder">Cover<br>coming soon</div>
+      <div>
+        <h2>Dolor Sit Amet: Another Title</h2>
+        <p><em>by Author Name</em></p>
+        <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores.</p>
+        <p><a href="https://example.com/REPLACE-WITH-RETAILER-LINK" rel="noopener">Buy this book</a></p>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="y">2026</span> Emmet Park Press</p>
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Emmet Park Press</title>
+  <meta name="description" content="Contact Emmet Park Press.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="index.html">Emmet Park Press</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="books.html">Books</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1>Contact</h1>
+    <p>Questions, submissions, or just hello. Fill in the form and we'll reply as soon as we can.</p>
+
+    <!--
+      TODO: replace the action URL with your form service endpoint (e.g. Formspree).
+      The endpoint is public by design. Set the destination address (hello@emmetparkpress.com)
+      in the service's dashboard, NOT in this file, and enable its spam protection.
+    -->
+    <form action="https://formspree.io/f/REPLACE_ME" method="POST">
+      <label>Name
+        <input type="text" name="name" autocomplete="name" required maxlength="100">
+      </label>
+      <label>Email
+        <input type="email" name="email" autocomplete="email" required maxlength="200">
+      </label>
+      <label>Message
+        <textarea name="message" required maxlength="5000"></textarea>
+      </label>
+      <!-- Honeypot: real people never see or fill this. -->
+      <div class="hp" aria-hidden="true">
+        <label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
+      </div>
+      <button type="submit">Send message</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="y">2026</span> Emmet Park Press</p>
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
