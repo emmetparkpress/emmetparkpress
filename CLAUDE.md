@@ -29,7 +29,7 @@ and an identity kept separate from the owner's other projects.
 ## Site structure
 
 - `index.html` Home, `about.html`, `books.html`, `contact.html`, `thanks.html` (form redirect, noindex),
-  `privacy.html`, `404.html`, `css/style.css`.
+  `privacy.html`, `terms.html`, `404.html`, `css/style.css`.
 - Style: classic literary. Serif system fonts, sage green palette (`--accent: #4a6350`), all text colors
   checked for WCAG AA contrast.
 - Copy voice: warm, impersonal "we", no personal details.
