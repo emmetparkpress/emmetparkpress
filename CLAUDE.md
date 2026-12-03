@@ -16,9 +16,11 @@ and an identity kept separate from the owner's other projects.
 ## Stack and hosting
 
 - Plain HTML + CSS, no build step, system fonts only, no third-party scripts or cookies.
+- A `<meta>` Content-Security-Policy and referrer policy are set in every page head (GitHub Pages cannot send
+  custom headers). The only script is `js/year.js`, so there are no inline scripts. If the form or redirect
+  breaks, check `form-action` first.
 - Hosted on **GitHub Pages** from branch `main`, root folder. Custom domain via the `CNAME` file.
-- Repo: `emmetparkpress/emmetparkpress` (GitHub organization owned by the author's personal account,
-  membership set to private).
+- Repo: `emmetparkpress/emmetparkpress` (GitHub organization).
 - DNS and domain registration at **Porkbun**: four GitHub Pages `A` records on the root, `www` CNAME to
   `emmetparkpress.github.io`. The old Porkbun parking wildcard was deleted.
 - Email: **Proton Mail** on the custom domain (replaced Porkbun forwarding MX records). Public address is
