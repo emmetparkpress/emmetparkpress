@@ -1,10 +1,10 @@
 /* Emmet Park Press: classic literary. System fonts only, so no third-party requests. */
 :root {
-  --paper: #faf7f2;
-  --ink: #2b2622;
-  --muted: #6b625a;
-  --accent: #7a2e2e;
-  --rule: #d9d1c5;
+  --paper: #f4f6ef;
+  --ink: #232a25;
+  --muted: #5d675f;
+  --accent: #4a6350;
+  --rule: #d3dacb;
   --measure: 38rem;
 }
 
@@ -73,7 +73,7 @@ h2 { font-size: 1.35rem; margin: 2rem 0 0.5rem; }
 .book { display: grid; grid-template-columns: 7rem 1fr; gap: 1.25rem; margin: 1.75rem 0; }
 .cover {
   aspect-ratio: 2 / 3;
-  background: #e9e2d6;
+  background: #e1e8da;
   border: 1px solid var(--rule);
   display: grid; place-items: center;
   color: var(--muted); font-size: 0.8rem; text-align: center; padding: 0.5rem;
@@ -94,7 +94,7 @@ button {
   background: var(--accent); color: #fff;
   border: 0; border-radius: 2px; padding: 0.7rem 1.6rem; cursor: pointer;
 }
-button:hover { background: #5f2323; }
+button:hover { background: #364a3b; }
 .hp { position: absolute; left: -9999px; }  /* honeypot field for spam bots */
 
 footer {
