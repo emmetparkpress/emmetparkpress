@@ -111,3 +111,5 @@ footer {
 @media (prefers-reduced-motion: no-preference) {
   a, button { transition: color 0.15s, background-color 0.15s; }
 }
+
+.note { margin: 0; color: var(--muted); font-size: 0.85rem; }
