@@ -15,7 +15,8 @@ and an identity kept separate from the owner's other projects.
 
 ## Stack and hosting
 
-- Plain HTML + CSS, no build step, system fonts only, no third-party scripts or cookies.
+- Plain HTML + CSS, no build step, no third-party scripts, requests or cookies. Fonts are self-hosted in `fonts/`
+  (SIL Open Font License; license files included).
 - A `<meta>` Content-Security-Policy and referrer policy are set in every page head (GitHub Pages cannot send
   custom headers). The only script is `js/year.js`, so there are no inline scripts. If the form or redirect
   breaks, check `form-action` first.
@@ -30,9 +31,40 @@ and an identity kept separate from the owner's other projects.
 
 - `index.html` Home, `about.html`, `books.html`, `contact.html`, `thanks.html` (form redirect, noindex),
   `privacy.html`, `terms.html`, `404.html`, `css/style.css`.
-- Style: classic literary. Serif system fonts, sage green palette (`--accent: #4a6350`), all text colors
-  checked for WCAG AA contrast.
-- Copy voice: warm, impersonal "we", no personal details.
+- Style and brand rules: see "Brand rules" below.
+- Copy voice: warm, impersonal "we", no personal details (owner's decision, December 2026).
+
+## Brand rules (follow on every change)
+
+Colors (use only these; defined as `--epp-*` variables in `css/style.css`):
+- Emmet Green `#22402F`: headings, nav, buttons, footer background
+- Cream `#F4EFE4`: page background. Paper `#FBF8F1`: cards, panels, inputs
+- Ink `#1C2420`: body text
+- Gold line `#A8874E`: thin rules and dividers only, never text
+- Gold text `#846530` on cream/paper, `#D9BF86` on green: small gold text only
+- Book-specific accent colors (e.g. a title's own teal) appear only on that book's page.
+
+Fonts (self-hosted only; never load from Google or any other third party; no other fonts):
+- Wordmark/big titles: Cormorant SC 600, letter-spacing 0.1em
+- Headings: Cormorant Garamond 600 (italic 500 for subtitles)
+- Body: EB Garamond 400, about 19px, line-height 1.6. Never set paragraphs in Cormorant.
+- Labels, buttons, nav: Josefin Sans 600, uppercase, letter-spacing 0.2em, 13-15px
+
+Logo:
+- Use only the supplied files: green badge (default, on cream), cream badge (on green), cross alone (favicon,
+  anything under 60px). Min width 80px, clear space at least 25% of the badge width.
+- Never stretch, recolor, rotate, add effects, or retype the lettering.
+- Logo files are not in the repo yet. The header uses a text wordmark until they are added.
+
+Style:
+- Warm, gracious, uncluttered: cream backgrounds, generous white space, green bands, thin gold rules.
+- No gradients, bright colors, emoji, heavy shadows or busy patterns. Text contrast must meet WCAG AA (4.5:1).
+- Photos: only ones the owner has rights and consent for, black-and-white or warm tones, no stock photos of
+  modern people. Strip EXIF metadata, write alt text, and do not name living people.
+- Footer: "(c) [current year] Emmet Park Press. All rights reserved." Use the TM symbol only after a trademark
+  search, never the registered symbol unless the mark is registered.
+- Voice: impersonal "we". Do not use the owner's legal name or family details anywhere in the repo or site.
+  The owner's brand guide files contain a full legal name, so they must never be committed.
 
 ## Current state (December 2026)
 
@@ -43,11 +75,12 @@ and an identity kept separate from the owner's other projects.
 
 1. Confirm wording of the claims about "attention" to each book, and "we" vs. "I".
 2. Decide whether to state a manuscript submissions policy.
-3. Add real titles: title, author, blurb, retailer link, compressed cover (strip metadata) in `images/`.
-4. Decide whether the catalog's author line links to the owner's other public author page (this publicly
+3. Add the logo files (green badge, cream badge, cross alone; SVG or hi-res PNG) and a favicon from the cross.
+4. Add real titles: title, author, blurb, retailer link, compressed cover (strip metadata) in `images/`.
+5. Decide whether the catalog's author line links to the owner's other public author page (this publicly
    links the two identities, so it is a deliberate choice).
-5. Possible extras: favicon, `og:` social tags, `sitemap.xml`, legal review of the privacy page.
-6. Enforce HTTPS in GitHub Pages settings if not already on.
+6. Possible extras: favicon, `og:` social tags, `sitemap.xml`, legal review of the privacy page.
+7. Enforce HTTPS in GitHub Pages settings if not already on.
 
 ## Working agreements
 

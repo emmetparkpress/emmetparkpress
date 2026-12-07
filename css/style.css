@@ -1,39 +1,59 @@
-/* Emmet Park Press: classic literary. System fonts only, so no third-party requests. */
+/* Emmet Park Press: brand styles.
+   Fonts are self-hosted (SIL Open Font License, see /fonts) so no third-party requests are made. */
+
+@font-face { font-family: "Cormorant SC"; font-weight: 600; font-style: normal; font-display: swap;
+  src: url("../fonts/cormorant-sc-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-weight: 600; font-style: normal; font-display: swap;
+  src: url("../fonts/cormorant-garamond-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-weight: 500; font-style: italic; font-display: swap;
+  src: url("../fonts/cormorant-garamond-latin-500-italic.woff2") format("woff2"); }
+@font-face { font-family: "EB Garamond"; font-weight: 400; font-style: normal; font-display: swap;
+  src: url("../fonts/eb-garamond-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "EB Garamond"; font-weight: 400; font-style: italic; font-display: swap;
+  src: url("../fonts/eb-garamond-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Josefin Sans"; font-weight: 600; font-style: normal; font-display: swap;
+  src: url("../fonts/josefin-sans-latin-600-normal.woff2") format("woff2"); }
+
 :root {
-  --paper: #f4f6ef;
-  --ink: #232a25;
-  --muted: #5d675f;
-  --accent: #4a6350;
-  --rule: #d3dacb;
-  --measure: 38rem;
+  --epp-green: #22402F;           /* headings, nav, buttons, footer */
+  --epp-cream: #F4EFE4;           /* page background */
+  --epp-paper: #FBF8F1;           /* cards, panels, inputs */
+  --epp-ink: #1C2420;             /* body text */
+  --epp-gold-line: #A8874E;       /* thin rules and dividers only, never text */
+  --epp-gold-text-light: #846530; /* small gold text on cream/paper */
+  --epp-gold-text-dark: #D9BF86;  /* small gold text on green */
+  --measure: 40rem;
 }
 
 * { box-sizing: border-box; }
 
-html { font-size: 112.5%; }
+html { font-size: 100%; }
 
 body {
   margin: 0;
-  background: var(--paper);
-  color: var(--ink);
-  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
-  line-height: 1.65;
+  background: var(--epp-cream);
+  color: var(--epp-ink);
+  font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  font-size: 1.1875rem;   /* 19px */
+  line-height: 1.6;
 }
 
-a { color: var(--accent); text-underline-offset: 0.15em; }
-a:hover { text-decoration-thickness: 2px; }
+a { color: var(--epp-green); text-underline-offset: 0.18em; }
+a:hover { color: var(--epp-ink); text-decoration-thickness: 2px; }
 a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
-  outline: 3px solid var(--accent);
+  outline: 3px solid var(--epp-green);
   outline-offset: 2px;
 }
 
 .skip {
   position: absolute; left: -999px; top: 0;
-  background: var(--ink); color: var(--paper); padding: 0.5rem 1rem;
+  background: var(--epp-green); color: var(--epp-cream); padding: 0.5rem 1rem;
+  font-family: "Josefin Sans", sans-serif; font-weight: 600;
 }
 .skip:focus { left: 0; z-index: 10; }
 
-header, main, footer {
+header, main, .band-inner {
   max-width: var(--measure);
   margin: 0 auto;
   padding: 0 1.25rem;
@@ -43,73 +63,113 @@ header { padding-top: 2.5rem; text-align: center; }
 
 .brand {
   display: inline-block;
-  font-size: 1.6rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--ink);
+  font-family: "Cormorant SC", Georgia, serif;
+  font-weight: 600;
+  font-size: 2.1rem;
+  letter-spacing: 0.1em;
+  line-height: 1.2;
+  color: var(--epp-green);
   text-decoration: none;
 }
 
-nav { margin: 1rem 0 0; padding: 0.75rem 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
-nav a {
-  margin: 0 0.9rem;
-  color: var(--ink);
-  text-decoration: none;
-  font-variant: small-caps;
-  letter-spacing: 0.06em;
+nav {
+  margin: 1.1rem 0 0;
+  padding: 0.85rem 0;
+  border-top: 1px solid var(--epp-gold-line);
+  border-bottom: 1px solid var(--epp-gold-line);
 }
-nav a:hover, nav a[aria-current="page"] { color: var(--accent); text-decoration: underline; }
+nav a, button, label {
+  font-family: "Josefin Sans", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+}
+nav a {
+  display: inline-block;
+  margin: 0.2rem 0.7rem;
+  font-size: 0.8125rem;   /* 13px */
+  color: var(--epp-green);
+  text-decoration: none;
+}
+nav a:hover, nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 0.5em; }
 
 main { padding-top: 2.5rem; padding-bottom: 3rem; }
 
-h1, h2 { font-weight: normal; line-height: 1.25; }
-h1 { font-size: 2rem; margin: 0 0 1rem; }
-h2 { font-size: 1.35rem; margin: 2rem 0 0.5rem; }
+h1, h2 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 600;
+  color: var(--epp-green);
+  line-height: 1.2;
+}
+h1 { font-size: 2.6rem; margin: 0 0 1rem; }
+h2 { font-size: 1.7rem; margin: 2.2rem 0 0.5rem; }
 
-.tagline { font-style: italic; color: var(--muted); font-size: 1.15rem; }
+.tagline {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1.5rem;
+  color: var(--epp-gold-text-light);
+  margin-top: 0;
+}
 
-.ornament { text-align: center; color: var(--accent); letter-spacing: 0.5em; margin: 2rem 0; }
+/* Green band used to separate sections */
+.band { background: var(--epp-green); color: var(--epp-cream); margin-top: 2rem; padding: 2.75rem 0; text-align: center; }
+.band h1 { color: var(--epp-cream); margin: 0 0 0.5rem; }
+.band .tagline { color: var(--epp-gold-text-dark); margin: 0; }
+
+/* Thin gold rule used as a divider */
+.ornament { width: 5rem; height: 0; border-top: 1px solid var(--epp-gold-line); margin: 2.25rem auto; }
 
 .book { display: grid; grid-template-columns: 7rem 1fr; gap: 1.25rem; margin: 1.75rem 0; }
 .cover {
   aspect-ratio: 2 / 3;
-  background: #e1e8da;
-  border: 1px solid var(--rule);
+  background: var(--epp-paper);
+  border: 1px solid var(--epp-gold-line);
   display: grid; place-items: center;
-  color: var(--muted); font-size: 0.8rem; text-align: center; padding: 0.5rem;
+  color: var(--epp-ink); font-size: 0.85rem; text-align: center; padding: 0.5rem;
 }
 .book h2 { margin-top: 0; }
 
 form { display: grid; gap: 1.1rem; margin-top: 1.5rem; }
-label { display: grid; gap: 0.3rem; font-variant: small-caps; letter-spacing: 0.04em; }
+label { display: grid; gap: 0.4rem; font-size: 0.8125rem; color: var(--epp-green); }
 input, textarea {
-  font: inherit; color: inherit;
-  background: #fff; border: 1px solid var(--muted); border-radius: 2px;
+  font: inherit; color: var(--epp-ink);
+  letter-spacing: normal; text-transform: none;
+  background: var(--epp-paper); border: 1px solid var(--epp-green); border-radius: 2px;
   padding: 0.6rem 0.7rem;
 }
 textarea { min-height: 9rem; resize: vertical; }
 button {
   justify-self: start;
-  font: inherit; letter-spacing: 0.06em;
-  background: var(--accent); color: #fff;
-  border: 0; border-radius: 2px; padding: 0.7rem 1.6rem; cursor: pointer;
+  font-size: 0.875rem;    /* 14px */
+  background: var(--epp-green); color: var(--epp-cream);
+  border: 0; border-radius: 2px; padding: 0.8rem 1.7rem; cursor: pointer;
 }
-button:hover { background: #364a3b; }
+button:hover { background: var(--epp-ink); }
 .hp { position: absolute; left: -9999px; }  /* honeypot field for spam bots */
 
+.note { margin: 0; color: var(--epp-ink); font-size: 0.95rem; }
+
 footer {
-  padding-top: 1.5rem; padding-bottom: 2.5rem;
-  border-top: 1px solid var(--rule);
-  color: var(--muted); font-size: 0.85rem; text-align: center;
+  background: var(--epp-green);
+  color: var(--epp-cream);
+  margin-top: 3rem;
+  padding: 2rem 1.25rem 2.25rem;
+  text-align: center;
+  font-size: 0.95rem;
 }
+footer p { margin: 0; }
+footer a { color: var(--epp-gold-text-dark); }
+footer a:hover { color: var(--epp-cream); }
 
 @media (max-width: 30rem) {
   .book { grid-template-columns: 5rem 1fr; }
-  nav a { margin: 0 0.5rem; }
+  nav a { margin: 0.2rem 0.4rem; letter-spacing: 0.15em; }
+  h1 { font-size: 2.2rem; }
+  .brand { font-size: 1.7rem; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
   a, button { transition: color 0.15s, background-color 0.15s; }
 }
-
-.note { margin: 0; color: var(--muted); font-size: 0.85rem; }
