@@ -32,7 +32,10 @@ and an identity kept separate from the owner's other projects.
 - `index.html` Home, `about.html`, `books.html`, `contact.html`, `thanks.html` (form redirect, noindex),
   `privacy.html`, `terms.html`, `404.html`, `css/style.css`.
 - Style and brand rules: see "Brand rules" below.
-- Copy voice: warm, impersonal "we", no personal details (owner's decision, December 2026).
+- Copy voice: warm, impersonal "we", no personal details (owner's decision, December 2026). Keep it modest:
+  this is a brand-new press, so avoid promises about service levels or track record.
+- Submissions: say nothing about manuscript submissions anywhere on the site for now (owner's decision).
+- Final logo: the round badge SVGs in `images/` (with the city line, no moss arch) are confirmed final.
 
 ## Brand rules (follow on every change)
 
@@ -75,19 +78,21 @@ Style:
 
 ## Open decisions / next steps
 
-1. Confirm wording of the claims about "attention" to each book, and "we" vs. "I".
-2. Decide whether to state a manuscript submissions policy.
-3. Get the cross-alone logo file and add a favicon from it. Confirm which logo version is final (the owner's
-   preview images included variants with a moss arch and without the city line; the SVGs in use show the city line).
-4. Add real titles: title, author, blurb, retailer link, compressed cover (strip metadata) in `images/`.
-5. Decide whether the catalog's author line links to the owner's other public author page (this publicly
+1. Get the cross-alone logo file and add a favicon from it.
+2. Add real titles: title, author, blurb, retailer link, compressed cover (strip metadata) in `images/`.
+3. ON HOLD: whether the catalog's author line links to the owner's other public author page (this publicly
    links the two identities, so it is a deliberate choice).
-6. Possible extras: favicon, `og:` social tags, `sitemap.xml`, legal review of the privacy page.
-7. Enforce HTTPS in GitHub Pages settings if not already on.
+4. Waiting on the owner: book details, covers and rights, legal review items, account checks.
+5. Possible extras: `og:` social tags, `sitemap.xml`, legal review of the privacy page.
+6. Enforce HTTPS in GitHub Pages settings if not already on.
 
 ## Working agreements
 
 - The owner prefers bullet and numbered lists, direct honest feedback, and clarifying questions up front.
 - Highlight any personal information that appears in a prompt and pause before using it.
-- A stop hook asks that uncommitted changes be committed and pushed, so pushes go to `main` and the live
-  site updates within a minute or two.
+- **NEVER push or merge directly to `main`** (owner's standing rule, December 2026). Always: create a branch,
+  commit, push the branch, open a pull request, and wait for the owner's explicit approval before anything is
+  merged to `main`. `main` is the live site (GitHub Pages deploys it within a minute or two).
+- A stop hook asks that uncommitted changes be committed and pushed. Satisfy it by pushing the feature branch,
+  never `main`.
+- Branch deletion and tag pushes are blocked from the cloud session. The owner deletes finished branches on GitHub.
