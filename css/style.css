@@ -59,8 +59,9 @@ header, main, .band-inner {
   padding: 0 1.25rem;
 }
 
-header { padding-top: 2.5rem; text-align: center; }
+header { padding-top: 0.5rem; text-align: center; }
 
+.brand img { display: block; width: 140px; height: auto; margin: 2.2rem auto; }  /* clear space = 25% of badge width */
 .brand {
   display: inline-block;
   font-family: "Cormorant SC", Georgia, serif;
@@ -160,6 +161,7 @@ footer {
   font-size: 0.95rem;
 }
 footer p { margin: 0; }
+.footer-logo { display: block; width: 96px; height: auto; margin: 0 auto 1.5rem; }
 footer a { color: var(--epp-gold-text-dark); }
 footer a:hover { color: var(--epp-cream); }
 

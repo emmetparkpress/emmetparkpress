@@ -54,7 +54,9 @@ Logo:
 - Use only the supplied files: green badge (default, on cream), cream badge (on green), cross alone (favicon,
   anything under 60px). Min width 80px, clear space at least 25% of the badge width.
 - Never stretch, recolor, rotate, add effects, or retype the lettering.
-- Logo files are not in the repo yet. The header uses a text wordmark until they are added.
+- Files are in `images/`: `EmmetParkPress_round_green.svg` (header, 140px) and `EmmetParkPress_round_cream.svg`
+  (footer, 96px). Embedded C2PA metadata was stripped; the artwork is unchanged. The cross-alone file is not
+  supplied yet, so there is no favicon.
 
 Style:
 - Warm, gracious, uncluttered: cream backgrounds, generous white space, green bands, thin gold rules.
@@ -75,7 +77,8 @@ Style:
 
 1. Confirm wording of the claims about "attention" to each book, and "we" vs. "I".
 2. Decide whether to state a manuscript submissions policy.
-3. Add the logo files (green badge, cream badge, cross alone; SVG or hi-res PNG) and a favicon from the cross.
+3. Get the cross-alone logo file and add a favicon from it. Confirm which logo version is final (the owner's
+   preview images included variants with a moss arch and without the city line; the SVGs in use show the city line).
 4. Add real titles: title, author, blurb, retailer link, compressed cover (strip metadata) in `images/`.
 5. Decide whether the catalog's author line links to the owner's other public author page (this publicly
    links the two identities, so it is a deliberate choice).
