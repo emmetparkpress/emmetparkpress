@@ -20,7 +20,10 @@ and an identity kept separate from the owner's other projects.
 - A `<meta>` Content-Security-Policy and referrer policy are set in every page head (GitHub Pages cannot send
   custom headers). The only script is `js/year.js`, so there are no inline scripts. If the form or redirect
   breaks, check `form-action` first.
-- Hosted on **GitHub Pages** from branch `main`, root folder. Custom domain via the `CNAME` file.
+- Hosted on **GitHub Pages**, deployed by our own workflow `.github/workflows/pages.yml` (Pages Source is set to
+  "GitHub Actions"). It runs on every push to `main` and can be started by hand (Actions tab, Run workflow).
+  Do not re-run a failed run of it (that uploads a duplicate artifact and fails); start a new run instead.
+  Custom domain via the `CNAME` file. Only site files are published (not notes or the README).
 - Repo: `emmetparkpress/emmetparkpress` (GitHub organization).
 - DNS and domain registration at **Porkbun**: four GitHub Pages `A` records on the root, `www` CNAME to
   `emmetparkpress.github.io`. The old Porkbun parking wildcard was deleted.
