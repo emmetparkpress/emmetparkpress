@@ -53,15 +53,25 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 .skip:focus { left: 0; z-index: 10; }
 
-header, main, .band-inner {
+main, .band-inner {
   max-width: var(--measure);
   margin: 0 auto;
   padding: 0 1.25rem;
 }
 
-header { padding-top: 0.5rem; text-align: center; }
+/* Header: badge on the left, menu on the right, thin gold rule below */
+header {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 2rem;
+  border-bottom: 1px solid var(--epp-gold-line);
+}
 
-.brand img { display: block; width: 140px; height: auto; margin: 2.2rem auto; }  /* clear space = 25% of badge width */
+.brand img { display: block; width: 170px; height: auto; margin: 2.65rem 0; }  /* clear space = 25% of badge width */
 .brand {
   display: inline-block;
   font-family: "Cormorant SC", Georgia, serif;
@@ -73,12 +83,7 @@ header { padding-top: 0.5rem; text-align: center; }
   text-decoration: none;
 }
 
-nav {
-  margin: 1.1rem 0 0;
-  padding: 0.85rem 0;
-  border-top: 1px solid var(--epp-gold-line);
-  border-bottom: 1px solid var(--epp-gold-line);
-}
+nav { display: flex; flex-wrap: wrap; justify-content: flex-end; }
 nav a, button, label {
   font-family: "Josefin Sans", "Helvetica Neue", Arial, sans-serif;
   font-weight: 600;
@@ -87,7 +92,7 @@ nav a, button, label {
 }
 nav a {
   display: inline-block;
-  margin: 0.2rem 0.7rem;
+  margin: 0.2rem 0 0.2rem 1.7rem;
   font-size: 0.8125rem;   /* 13px */
   color: var(--epp-green);
   text-decoration: none;
@@ -164,6 +169,12 @@ footer p { margin: 0; }
 .footer-logo { display: block; width: 96px; height: auto; margin: 0 auto 1.5rem; }
 footer a { color: var(--epp-gold-text-dark); }
 footer a:hover { color: var(--epp-cream); }
+
+@media (max-width: 40rem) {
+  header { flex-direction: column; }
+  nav { justify-content: center; margin-bottom: 1.5rem; }
+  nav a { margin: 0.2rem 0.6rem; }
+}
 
 @media (max-width: 30rem) {
   .book { grid-template-columns: 5rem 1fr; }
