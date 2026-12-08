@@ -61,7 +61,7 @@ Logo:
 - Use only the supplied files: green badge (default, on cream), cream badge (on green), cross alone (favicon,
   anything under 60px). Min width 80px, clear space at least 25% of the badge width.
 - Never stretch, recolor, rotate, add effects, or retype the lettering.
-- Files are in `images/`: `EmmetParkPress_round_green.svg` (header, 170px) and `EmmetParkPress_round_cream.svg`
+- Files are in `images/`: `EmmetParkPress_round_green.svg` (header, 196px) and `EmmetParkPress_round_cream.svg`
   (footer, 96px). Embedded C2PA metadata was stripped; the artwork is unchanged. The cross-alone file is not
   supplied yet, so there is no favicon.
 
