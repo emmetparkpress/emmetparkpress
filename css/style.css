@@ -71,7 +71,7 @@ header {
   border-bottom: 1px solid var(--epp-gold-line);
 }
 
-.brand img { display: block; width: 170px; height: auto; margin: 2.65rem 0; }  /* clear space = 25% of badge width */
+.brand img { display: block; width: 196px; height: auto; margin: 3.05rem 0; }  /* clear space = 25% of badge width */
 .brand {
   display: inline-block;
   font-family: "Cormorant SC", Georgia, serif;
