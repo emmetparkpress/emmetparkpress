@@ -38,7 +38,8 @@ and an identity kept separate from the owner's other projects.
 - Copy voice: warm, impersonal "we", no personal details (owner's decision, December 2026). Keep it modest:
   this is a brand-new press, so avoid promises about service levels or track record.
 - Submissions: say nothing about manuscript submissions anywhere on the site for now (owner's decision).
-- Final logo: the round badge SVGs in `images/` (with the city line, no moss arch) are confirmed final.
+- Final logo: the round badge SVGs in `images/` (updated December 8, 2026: now has a place name above the cross and
+  "Savannah" below; no moss arch) are the current version. Replace them only with the owner's supplied files.
 
 ## Brand rules (follow on every change)
 
@@ -60,7 +61,7 @@ Logo:
 - Use only the supplied files: green badge (default, on cream), cream badge (on green), cross alone (favicon,
   anything under 60px). Min width 80px, clear space at least 25% of the badge width.
 - Never stretch, recolor, rotate, add effects, or retype the lettering.
-- Files are in `images/`: `EmmetParkPress_round_green.svg` (header, 140px) and `EmmetParkPress_round_cream.svg`
+- Files are in `images/`: `EmmetParkPress_round_green.svg` (header, 170px) and `EmmetParkPress_round_cream.svg`
   (footer, 96px). Embedded C2PA metadata was stripped; the artwork is unchanged. The cross-alone file is not
   supplied yet, so there is no favicon.
 
